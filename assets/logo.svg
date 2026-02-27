@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <radialGradient id="bg" cx="35%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="55%" stop-color="#070a12"/>
+      <stop offset="100%" stop-color="#05060b"/>
+    </radialGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="50%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="1024" rx="140" fill="url(#bg)"/>
+
+  <!-- Outer ring -->
+  <circle cx="512" cy="512" r="340" fill="none" stroke="url(#neon)" stroke-width="18" opacity="0.9" filter="url(#glow)"/>
+  <circle cx="512" cy="512" r="300" fill="none" stroke="#10172a" stroke-width="10" opacity="0.9"/>
+
+  <!-- Arbitrage arrows -->
+  <path d="M300 420c65-120 190-200 330-200 54 0 106 12 154 34"
+        fill="none" stroke="url(#neon)" stroke-width="22" stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M780 254l26 90-92 18" fill="none" stroke="url(#neon)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+
+  <path d="M724 604c-65 120-190 200-330 200-54 0-106-12-154-34"
+        fill="none" stroke="url(#neon)" stroke-width="22" stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M244 770l-26-90 92-18" fill="none" stroke="url(#neon)" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)"/>
+
+  <!-- Center coin -->
+  <circle cx="512" cy="512" r="190" fill="#0b1224" stroke="#1f2a44" stroke-width="10"/>
+  <circle cx="512" cy="512" r="170" fill="none" stroke="url(#neon)" stroke-width="10" opacity="0.85"/>
+
+  <!-- Bitcoin-esque "B" mark -->
+  <g transform="translate(512 512)" filter="url(#glow)">
+    <path d="M-28 -120v240" stroke="url(#neon)" stroke-width="18" stroke-linecap="round"/>
+    <path d="M 28 -120v240" stroke="url(#neon)" stroke-width="18" stroke-linecap="round" opacity="0.85"/>
+
+    <path d="M-70 -84h92c42 0 70 20 70 52 0 24-14 40-34 48 28 8 46 26 46 54 0 40-32 62-78 62h-96V-84z
+             M-16 -54v64h44c22 0 36-10 36-30 0-22-14-34-38-34h-42z
+             M-16 38v74h54c28 0 44-12 44-36 0-24-16-38-46-38h-52z"
+          fill="url(#neon)"/>
+  </g>
+
+  <!-- Title -->
+  <text x="512" y="910" text-anchor="middle"
+        font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial"
+        font-size="44" fill="#dbeafe" opacity="0.9">BTC ARBITRAGE</text>
+  <text x="512" y="952" text-anchor="middle"
+        font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial"
+        font-size="26" fill="#94a3b8" opacity="0.9">Dashboard</text>
+</svg>
